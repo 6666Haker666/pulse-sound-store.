@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#181818"/><stop offset=".58" stop-color="#080808"/><stop offset="1" stop-color="#020202"/></linearGradient>
+  <linearGradient id="red" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#ff5555"/><stop offset=".45" stop-color="#ed2028"/><stop offset="1" stop-color="#970b12"/></linearGradient>
+  <filter id="shadow" x="-30%" y="-30%" width="160%" height="170%"><feGaussianBlur in="SourceAlpha" stdDeviation="7" result="blur"/><feOffset dy="7" result="off"/><feComponentTransfer><feFuncA type="linear" slope=".65"/></feComponentTransfer><feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<rect width="512" height="512" rx="112" fill="url(#bg)"/>
+<rect x="3" y="3" width="506" height="506" rx="109" fill="none" stroke="#3b1719" stroke-width="5"/>
+<path d="M56 126H456" stroke="#ed2929" stroke-width="3" opacity=".55"/>
+<g transform="skewX(-11)" text-anchor="middle" font-family="Arial Black,Impact,sans-serif" font-weight="1000" font-style="italic" paint-order="stroke fill" filter="url(#shadow)">
+ <text x="256" y="244" font-size="94" letter-spacing="-5" fill="#f7f7f7" stroke="#111" stroke-width="7">PULSE</text>
+ <text x="256" y="345" font-size="91" letter-spacing="-4" fill="url(#red)" stroke="#250608" stroke-width="8">SOUND</text>
+</g>
+<path d="M76 391H177l22-22 25 43 31-74 31 94 27-54 21 17h102" fill="none" stroke="#ed2929" stroke-width="7" stroke-linecap="square" stroke-linejoin="miter"/>
+<path d="M76 405H436" stroke="#ed2929" stroke-width="2" opacity=".35"/>
+</svg>
